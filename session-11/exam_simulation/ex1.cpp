@@ -151,9 +151,7 @@ bool checkStringXAnagram(string a, string b) {
 void identifyAnagram(string *original_strings, int size) {
     cout << "ANAGRAMS:\n";
     for(int i = 0; i < size; i++) {
-        // fissiamo original_strings[i] come primo elemento
         for(int j = 0; j < size; j++) {
-            // fissiamo original_strings[j] come secondo elemento
             if(i != j) {
                 if(checkStringXAnagram(original_strings[i], original_strings[j])) {
                     cout << "- " <<  original_strings[i] << " & " << original_strings[j] << "\n";
