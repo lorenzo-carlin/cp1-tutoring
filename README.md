@@ -55,6 +55,8 @@ Every session includes:
 
 > ⏳ The solutions for the most recent session are published shortly after the class.
 
+> 📋 The mock exam reviewed during Session 11 is available in [Exam Simulation](./session-11/exam_simulation/README.md).
+
 ---
 
 ## 📂 Repository structure
@@ -69,6 +71,9 @@ cp1-tutoring/
 ├── session-04/
 ├── …
 ├── session-11/
+│   ├── README.md          # session menu
+│   ├── solutions/         # session solutions
+│   └── exam_simulation/   # mock exam solutions
 └── README.md              # you are here
 ```
 
