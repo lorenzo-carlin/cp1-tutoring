@@ -12,7 +12,7 @@ Pick a problem to start:
 
 ## 🔑 Solutions
 
-* [View Solutions for Session 11](./solutions/README.md)
+* [View Solutions for Session 11](./solutions/)
 
 *(Note: If the link above says "Page not found" or "Available soon", the solutions have not been released yet. They are typically published the day after the tutoring session).*
 
@@ -25,6 +25,6 @@ The mock exam reviewed during the session is available with its solutions:
 1. [Exercise 1: String analysis & anagrams](./exam_simulation/ex1.cpp) (input file: [`strings-input.txt`](./exam_simulation/strings-input.txt))
 2. [Exercise 2: Doubly linked list insertion](./exam_simulation/ex2.cpp)
 
-[📄 Exam Simulation README](./exam_simulation/)
+[📄 Exam Simulation README](./exam_simulation/README.md)
 
 [⬅️ Back to Main Menu](../README.md)
